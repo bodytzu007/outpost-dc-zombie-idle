@@ -8,10 +8,9 @@ An idle clicker with action, set in zombie-overrun Washington, D.C. You hold a c
 
 ## Status
 
-**Live globally (Full Launch)** on CrazyGames and GamePix.
+**Live globally (Full Launch)** on CrazyGames.
 
 - CrazyGames: https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae
-- GamePix: https://www.gamepix.com/play/outpost-d-c-zombie-idle
 
 Published under the studio name Zelus Games. On CrazyGames it scored 17/20 on desktop in its launch report.
 
@@ -37,7 +36,7 @@ Published under the studio name Zelus Games. On CrazyGames it scored 17/20 on de
 - Plain JavaScript, loaded as ordered script files; no engine and no bundler
 - Canvas 2D; the art is drawn in code, so there are no image or audio files in the game build
 - Language packs loaded on demand
-- CrazyGames SDK v3 integration (init and loading lifecycle, rewarded ads, cloud save through the Data module); GamePix build as well
+- CrazyGames SDK v3 integration (init and loading lifecycle, rewarded ads, cloud save through the Data module)
 
 ## Screenshots
 
