@@ -6,7 +6,7 @@ An idle clicker with action, set in zombie-overrun Washington, D.C. You hold a c
 
 ## Status
 
-**Live** on CrazyGames (Basic Launch) and GamePix.
+**Live globally (Full Launch)** on CrazyGames and GamePix.
 
 - CrazyGames: https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae
 - GamePix: https://www.gamepix.com/play/outpost-d-c-zombie-idle
