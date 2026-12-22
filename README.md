@@ -2,6 +2,8 @@
 
 An idle clicker with action, set in zombie-overrun Washington, D.C. You hold a corner shop called Spore Mart: tap to shoot zombies, sell the loot, and spend Meteor Crystals on guns, barricades, shop upgrades and survivors.
 
+<a href="https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae"><img src="assets/play-on-crazygames.svg" alt="Play Outpost D.C.: Zombie Idle on CrazyGames" height="48"></a>
+
 ![Cover](media/cover.jpg)
 
 ## Status
